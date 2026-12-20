@@ -29,6 +29,15 @@
   </url>
   
   <url>
+    <loc>https://iullius.com/moments/index.html</loc>
+    
+    <lastmod>2024-07-21</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://iullius.com/2024/06/19/011FourAdvAttack/</loc>
     
     <lastmod>2024-06-19</lastmod>
@@ -176,7 +185,7 @@
   </url>
   
   <url>
-    <loc>https://iullius.com/tags/Matlab/</loc>
+    <loc>https://iullius.com/tags/Cryptography/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -204,28 +213,7 @@
   </url>
   
   <url>
-    <loc>https://iullius.com/tags/Netflix/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://iullius.com/tags/Cryptography/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://iullius.com/tags/Blockchain/</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
-    <loc>https://iullius.com/tags/Life/</loc>
+    <loc>https://iullius.com/tags/Matlab/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
@@ -239,7 +227,28 @@
   </url>
   
   <url>
+    <loc>https://iullius.com/tags/Blockchain/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://iullius.com/tags/Netflix/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://iullius.com/tags/AI-Security/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
+    <loc>https://iullius.com/tags/Life/</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
