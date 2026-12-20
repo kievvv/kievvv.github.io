@@ -2,6 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   
   <url>
+    <loc>https://iullius.com/about/index.html</loc>
+    
+    <lastmod>2026-12-20</lastmod>
+    
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  
+  <url>
     <loc>https://iullius.com/2023/07/06/001HelloWorldLog/</loc>
     
     <lastmod>2026-12-20</lastmod>
@@ -122,15 +131,6 @@
     <loc>https://iullius.com/2023/07/19/002CryptoNote/</loc>
     
     <lastmod>2023-09-23</lastmod>
-    
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  
-  <url>
-    <loc>https://iullius.com/about/index.html</loc>
-    
-    <lastmod>2023-08-24</lastmod>
     
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
